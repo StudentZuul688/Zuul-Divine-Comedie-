@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ItemList
+comment1.params=
+comment1.target=ItemList()
+comment2.params=pItem
+comment2.target=void\ addItem(Item)
+comment3.params=pName
+comment3.target=Item\ removeItem(java.lang.String)
+comment4.params=pName
+comment4.target=Item\ getItem(java.lang.String)
+comment5.params=
+comment5.target=java.lang.String\ getItemString()
+numComments=6

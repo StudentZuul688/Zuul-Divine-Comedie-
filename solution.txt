@@ -1,0 +1,12 @@
+go south
+go down
+go east
+go south 
+go east 
+go east
+go north
+take key
+go south 
+use key
+go east
+go down

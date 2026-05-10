@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Beamer
+comment1.params=pName\ pDescription\ pLongDescription\ pWeight
+comment1.target=Beamer(java.lang.String,\ java.lang.String,\ java.lang.String,\ int)
+comment2.params=pRoom
+comment2.target=void\ charge(Room)
+comment3.params=
+comment3.target=Room\ getChargedRoom()
+comment4.params=
+comment4.target=boolean\ isCharged()
+comment5.params=
+comment5.target=void\ clearCharge()
+numComments=6

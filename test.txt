@@ -1,0 +1,11 @@
+help
+go north
+go south
+go east
+go west 
+go down
+go up 
+look
+quit
+eat
+back
